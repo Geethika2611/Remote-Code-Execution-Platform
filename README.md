@@ -1,4 +1,4 @@
-# Remote Code Execution Platform (RCEP)
+# Remote Code Execution Platform 
 
 A multi-threaded **remote code execution server written in C**. Clients connect over TCP, authenticate with a role, and submit **C, Python, or Java** programs. The server runs them on the host and returns the output, using a **producer-consumer architecture** with pipe-based IPC and a pool of worker threads.
 
